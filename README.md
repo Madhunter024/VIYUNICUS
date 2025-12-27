@@ -40,6 +40,19 @@ To build and run VIYUNICUS, you will need:
 
 ---
 
+### **Quick Start / Demo**
+
+To verify that everything is working, you can run the included example:
+
+```bash
+# From the build directory
+./viyunicus ../examples/config_wall.txt
+```
+
+This will run a simulation on a simple wall obstacle (`examples/simple_wall.xyz`) and generate `examples/simulation_output.vtk`. Open this file in ParaView to see the flow around the wall.
+
+---
+
 ### **Step-by-Step Workflow**
 
 Here is how to go from scanning a room to visualizing airflow.

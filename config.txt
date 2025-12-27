@@ -14,5 +14,6 @@ initial_uz = 0.0
 num_timesteps = 100
 
 # I/O files
-point_cloud_file = obstacle.xyz
+# Place your .xyz file in the same directory as this config file
+point_cloud_file = my_scan.xyz
 output_vtk_file = simulation_output.vtk

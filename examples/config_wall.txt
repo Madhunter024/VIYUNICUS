@@ -1,0 +1,18 @@
+# Simulation Parameters
+
+# Grid dimensions
+grid_width = 10
+grid_height = 10
+grid_depth = 10
+
+# LBM parameters
+tau = 0.6
+initial_rho = 1.0
+initial_ux = 0.01
+initial_uy = 0.0
+initial_uz = 0.0
+num_timesteps = 100
+
+# I/O files
+point_cloud_file = simple_wall.xyz
+output_vtk_file = simulation_output.vtk
