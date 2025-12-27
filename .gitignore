@@ -1,0 +1,13 @@
+# Build artifacts
+build/
+
+# Output simulation files
+*.vtk
+
+# System files
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
